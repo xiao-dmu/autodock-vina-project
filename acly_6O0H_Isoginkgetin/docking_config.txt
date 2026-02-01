@@ -1,0 +1,12 @@
+receptor = /Users/huixin_xiao/Docking/acly_6O0H_Isoginkgetin/protein.pdbqt
+ligand = /Users/huixin_xiao/Docking/acly_6O0H_Isoginkgetin/ligand.pdbqt
+out = /Users/huixin_xiao/Docking/acly_6O0H_Isoginkgetin/docking_result.pdbqt
+center_x = 112.467
+center_y = 173.023
+center_z = 180.668
+size_x = 30
+size_y = 30
+size_z = 30
+exhaustiveness = 32
+num_modes = 9
+energy_range = 4

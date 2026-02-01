@@ -1,0 +1,16 @@
+#打开1iep文件夹所在
+cd /Users/huixin_xiao/Docking/1iep 
+# pymol中打开1iep.pdb
+  #移除氯离子 (CL)
+  remove resn CL
+  #再次确保移除所有水 (HOH)并在all中add hydro**
+  remove solvent
+  #转换为单分子后保存为protein.pdb
+  #确定结合口袋中心坐标
+  chatlite create the pseudocenter for this protein and show the coordinates
+#转换为pdbqt格式并加氢等
+obabel protein.pdb -O protein.pdbqt -xr --partialcharge gasteiger
+obabel ligand.sdf -O ligand.pdbqt -xh --partialcharge gasteiger
+#执行对接
+vina --config /Users/huixin_xiao/Docking/1iep/docking_config.txt
+#pymol对结果进行可视化

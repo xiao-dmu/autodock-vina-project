@@ -1,0 +1,12 @@
+receptor = /Users/huixin_xiao/Docking/1iep/protein.pdbqt
+ligand = /Users/huixin_xiao/Docking/1iep/ligand.pdbqt
+out = /Users/huixin_xiao/Docking/1iep/docking_result.pdbqt
+center_x = 12
+center_y = 54.0
+center_z = 22.0
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 32
+num_modes = 9
+energy_range = 4

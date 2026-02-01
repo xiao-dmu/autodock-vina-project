@@ -1,0 +1,11 @@
+receptor = prepare.pdbqt
+ligand=ligand.pdbqt
+center_x=11.6 # 需要手动修改
+center_y=22.5 # 需要手动修改
+center_z=5.9  # 需要手动修改
+
+size_x=20
+size_y=20
+size_z=20
+
+exhaustiveness=16  # 可以调节的超参数
